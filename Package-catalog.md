@@ -39,6 +39,8 @@ Global structure :
 		...
 	]
 }</pre>
+`recommended`, `category` and `subcategory` seems to work only for official packages.
+
 Truncated example :
 <pre>{
 	"packages": [
