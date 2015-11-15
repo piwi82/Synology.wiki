@@ -8,7 +8,7 @@
 * Uri : `/api/getPackageList.php`
 * Variables :
  * `unique` : the syntax is `synology_{arch}_{model}`, can be found using `> grep 'unique' /etc/synoinfo.conf`.
- * `arch` : the device architecture has the same value than the one displayed in `unique`.
+ * `arch` : the architecture has the same value than the one displayed in `unique`.
  * `major` : the major version of DSM : **5**.2.5644
  * `minor` : the minor version of DSM : 5.**2**.5644
  * `build` : the build number of DSM : 5.2.**5644**
