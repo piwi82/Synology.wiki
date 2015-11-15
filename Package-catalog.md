@@ -21,7 +21,7 @@ URL syntax :
 Example :
 <pre>https://payment.synology.com/api/getPackageList.php?unique=synology_monaco_216play&arch=monaco&major=5&minor=2&build=5644&language=enu&timezone=Amsterdam&package_update_channel=stable</pre>
 
-## Returned catalog ##
+## The catalog ##
 
 Global structure :
 <pre>{
